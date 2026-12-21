@@ -1,7 +1,7 @@
 ---
 title: "Zuurkoolstamppot"
 category: "middag"
-subcategory: "gryte"
+subcategory: "gryter"
 ---
 
 # Zuurkoolstamppot
@@ -13,3 +13,5 @@ subcategory: "gryte"
 ## Fremgangsmåte
 
 1. <br />
+
+<br />
