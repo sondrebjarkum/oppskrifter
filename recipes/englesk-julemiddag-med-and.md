@@ -43,9 +43,9 @@ Dagen i forveien
    * port, thyme, orange peel and juice, cherry jam, soy sauce and balsamic vinegar, cook until thickens
 6. Lag sausen til anden
 7. Skrell og kok potetene
-8. Riskrem og appelsinsausen
-9. Sylte gulrot til forretten
-10. Forbered seitan/tofu - ikke avklart enda
+8. Sylte gulrot til forretten
+9. Forbered seitan/tofu - ikke avklart enda
+10. Lag desserten
 
 <br />
 
@@ -55,13 +55,14 @@ På dagen
 
    1. Stek røstipotet i panne og legg på rist til kjøling
    2. Stek Yorkshire pudding i ovn, legg på rist til kjøling
+   3. Forbered gulrøtter og pastinakk
 2. Anden i ovnen 2-2,5 time før gjestene skal komme, avhengig av steketid
 
    1. roast for approximately 40 minutes per kilo, plus 10 minutes
-3. Lag parsinakken i air fryer og gulrøttene i stekepanne med 30-40 min igjen av steketiden til anden
+3. Lag pastinakk i air fryer og gulrøttene i stekepanne med 30-40 min igjen av steketiden til anden
    1. Disse holdes varme på takke og kan derav lages mens anden er i ovnen
 4. Anden går ut av ovnen ikke lenge før gjestene kommer og hviles
    1. i mens går potetene inn i ovnen og
-   2. sausen og rødkålen varmes
+   2. sausen og rødkålen varmes, holdes varme på takke
 5. Sett sammen forretten
 6. Varm Yorkshire pudding like før servering i air fryer
