@@ -13,7 +13,7 @@ Forrett
 
 Middag
 
-* And sterkt med portvin og kirsebærskompott-glaze
+* And stekt med portvin og kirsebærskompott-glaze
 * Engelsk roasted poteter (fra Fallow)
 * Krydret rødkål
 * Parsenikk med parmesan
@@ -60,7 +60,7 @@ På dagen
 
    1. roast for approximately 40 minutes per kilo, plus 10 minutes
 3. Med 30 min igjen av steketiden til anden
-   1. Lag pastinakk i air fryer og gulrøttene i stekepanne 
+   1. Lag pastinakk i air fryer og gulrøttene i stekepanne
    2. Disse holdes varme på takke og kan derav lages mens anden er i ovnen
 4. Anden går ut av ovnen ikke lenge før gjestene kommer og hviles
    1. i mens går potetene inn i ovnen og
