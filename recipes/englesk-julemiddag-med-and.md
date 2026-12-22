@@ -7,6 +7,12 @@ category: "menyer"
 
 ## Komponenter
 
+Velkomstdrink
+
+* Champagne cocktail
+
+  * Sukkerbit, bitters, cognac, musserende, appelsinskall til pynt
+
 Forrett
 
 * Røkt laks (syltet gulrot) med små røstipoteter og urtekrem
