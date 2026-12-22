@@ -59,8 +59,9 @@ På dagen
 2. Anden i ovnen 2-2,5 time før gjestene skal komme, avhengig av steketid
 
    1. roast for approximately 40 minutes per kilo, plus 10 minutes
-3. Lag pastinakk i air fryer og gulrøttene i stekepanne med 30-40 min igjen av steketiden til anden
-   1. Disse holdes varme på takke og kan derav lages mens anden er i ovnen
+3. Med 30 min igjen av steketiden til anden
+   1. Lag pastinakk i air fryer og gulrøttene i stekepanne 
+   2. Disse holdes varme på takke og kan derav lages mens anden er i ovnen
 4. Anden går ut av ovnen ikke lenge før gjestene kommer og hviles
    1. i mens går potetene inn i ovnen og
    2. sausen og rødkålen varmes, holdes varme på takke
