@@ -14,22 +14,23 @@ Forrett
 Middag
 
 * And stekt med portvin og kirsebærskompott-glaze
-* Engelsk roasted poteter (fra Fallow)
+  * <https://www.youtube.com/shorts/RSjaW5IBTNo>
+  * <https://beyondsweetandsavory.com/port-and-currant-roasted-duck/>
+* Engelsk roasted poteter
+  * <https://www.youtube.com/shorts/eb2zKonAA1I>
+* Saus laget på kyllingkraft og portvin (tunerandgeorge)
 * Krydret rødkål
+  * <https://www.turnerandgeorge.co.uk/blogs/news/christmas-roast-duck-with-spiced-red-cabbage-honey-roasted-quince-port-and-redcurrant-gravy>
 * Parsenikk med parmesan
+  * <https://www.gressinghamduck.co.uk/recipes/parmesan-parsnips/>
 * Gulrøtter, glazed
   * <https://www.youtube.com/shorts/uGiedRlxijs>
 * Yorkshire pudding
-* Saus laget på kyllingkraft og portvin
 * Vegetar: noe seitan eller tofu - ikke avklart
 
 Dessert
 
 * Riskrem med maskarpone og appelsinsaus
-
-## Ingredienser
-
-* <br />
 
 ## Fremgangsmåte
 
