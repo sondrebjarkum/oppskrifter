@@ -1,9 +1,9 @@
 ---
-title: "Englesk julemiddag med and"
-category: "Menyer"
+title: "Engelsk julemiddag med and"
+category: "menyer"
 ---
 
-# Englesk julemiddag med and
+# Engelsk julemiddag med and
 
 ## Komponenter
 
