@@ -44,9 +44,10 @@ Dagen i forveien
 5. Lag glaze til anden
    * port, thyme, orange peel and juice, cherry jam, soy sauce and balsamic vinegar, cook until thickens
 6. Lag sausen til anden
-7. Riskrem og appelsinsausen
-8. Sylte gulrot til forretten
-9. Forbered seitan/tofu - ikke avklart enda
+7. Skrell og kok potetene
+8. Riskrem og appelsinsausen
+9. Sylte gulrot til forretten
+10. Forbered seitan/tofu - ikke avklart enda
 
 <br />
 
@@ -56,7 +57,6 @@ På dagen
 
    1. Stek røstipotet i panne og legg på rist til kjøling
    2. Stek Yorkshire pudding i ovn, legg på rist til kjøling
-   3. Skrell og kok potetene så de er klare til å gå i ovnen etter anden
 2. Anden i ovnen 2-2,5 time før gjestene skal komme, avhengig av steketid
 
    1. roast for approximately 40 minutes per kilo, plus 10 minutes
