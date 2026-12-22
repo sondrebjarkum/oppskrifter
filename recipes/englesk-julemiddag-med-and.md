@@ -58,11 +58,10 @@ På dagen
 2. Anden i ovnen 2-2,5 time før gjestene skal komme, avhengig av steketid
 
    1. roast for approximately 40 minutes per kilo, plus 10 minutes
-3. Forbered parsinakken og gulrøttene
-4. Anden går ut av ovnen cirka når gjestene kommer og hviles
+3. Lag parsinakken i air fryer og gulrøttene i stekepanne med 30-40 min igjen av steketiden til anden
+   1. Disse holdes varme på takke og kan derav lages mens anden er i ovnen
+4. Anden går ut av ovnen ikke lenge før gjestene kommer og hviles
    1. i mens går potetene inn i ovnen og
-   2. parstinakken stekes samtidig i air fryer og
-   3. gulrøttene tilberedes
-5. Hold gulrøtter og parstinakk varme på takke når ferdig
-6. Varm saus og rødkål, hold de varme på takke
-7. Varm Yorkshire pudding like før servering i air fryer
+   2. sausen og rødkålen varmes
+5. Sett sammen forretten
+6. Varm Yorkshire pudding like før servering i air fryer
