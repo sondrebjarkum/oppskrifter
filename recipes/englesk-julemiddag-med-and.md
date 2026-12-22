@@ -11,8 +11,6 @@ Forrett
 
 * Røkt laks (syltet gulrot) med små røstipoteter og urtekrem
 
-<br />
-
 Middag
 
 * And sterkt med portvin og kirsebærskompott-glaze
@@ -22,8 +20,6 @@ Middag
 * Yorkshire pudding
 * Saus laget på kyllingkraft og portvin
 * Vegetar: noe seitan eller tofu - ikke avklart
-
-<br />
 
 Dessert
 
