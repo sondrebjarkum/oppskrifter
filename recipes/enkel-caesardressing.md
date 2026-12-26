@@ -1,6 +1,6 @@
 ---
 title: "Enkel cæsardressing"
-category: "Sauser"
+category: "sauser"
 ---
 
 # Enkel cæsardressing
